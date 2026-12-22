@@ -1,7 +1,13 @@
 papers:
+  - title: "GenVinci reconstructs 3D molecular tissue scenes from histology to map senescence across aging and disease"
+    authors: "Xingjian Chen, Charles Comiter, Haochun Huang, Yinghan Wu, Ying-Li Su, Judy Zhou, Francesco Monticolo, Max Condouret, Styliani Sapantzi, Jianhuan Qi, Xuemeng Li, Yanwan Cao, Yanran Zhou, Ke Zhang, Ryota Tanaka, Kristina Todorova, Stefano Sol, Justin Ziegler, Denny Sakkas, Christine Lian, Shadmehr Demehri, Anna Mandinova, Wei Min, Jonathan C. Silverstein, Hemali Phatnani, Zhixun Dou, Jeon Woong Kang, Heng Yang, Aviv Regev, Collin M. Stultz, the NIH SenNet Consortium, Peter T. C. So, Jian Shu"
+    venue: "In Submission to Cell. 2026."
+    paper_pdf: https://www.biorxiv.org/content/10.64898/2026.11.17.767412v1
+    selected: y
+
   - title: "Inference of single cell profiles from histology stains with the Single Cell omics from Histology Analysis Framework (SCHAF)"
     authors: "Charles Comiter, Xingjian Chen, Eeshit Dhaval Vaishnav, Koseki J. Kobayashi-Kirschvink, Metamia Ciampricotti, Ke Zhang, Jason Murray, Francesco Monticolo, Jianhuan Qi, Ryota Tanaka, Sonia E. Brodowska, Bo Li, Yiming Yang, Scott J. Rodig, Angeliki Karatza, Alvaro Quintanal Villalonga, Madison Turner, Kathleen L. Pfaff, Judit Jané-Valbuena, Michal Slyper, Julia Waldman, Sebastian Vigneau, Jingyi Wu, Timothy R. Blosser, Åsa Segerstolpe, Daniel L. Abravanel, Nikhil Wagle, Shadmehr Demehri, Xiaowei Zhuang, Charles M. Rudin, Johanna Klughammer, Orit Rozenblatt-Rosen, Collin M. Stultz, Jian Shu, Aviv Regev"
-    venue: "In Revision/Submission to Nature. 2025."
+    venue: "In Revision/Submission to Nature. 2027."
     paper_pdf: https://www.biorxiv.org/content/10.1101/2023.03.21.533680v2
     press: https://www.nature.com/articles/d41586-024-03762-y
     selected: y

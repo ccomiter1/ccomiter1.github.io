@@ -1,0 +1,222 @@
+% Reconstructed from the published July 2025 CV.
+% Compile with pdfLaTeX (twice for longtable) or Tectonic.
+\documentclass[10pt,a4paper]{article}
+\usepackage[
+  left=36bp, right=33bp, top=72bp, bottom=147bp, footskip=75bp
+]{geometry}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage[hidelinks]{hyperref}
+
+\setlength{\parindent}{0pt}
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\setlength{\LTpre}{0pt}
+\setlength{\LTpost}{0pt}
+\setlength{\emergencystretch}{1em}
+
+\newlength{\labelcolumn}
+\setlength{\labelcolumn}{94bp}
+\newcommand{\cvrow}[3][11pt]{\textsc{#2} & #3\\\noalign{\vskip #1}}
+\newenvironment{education}{\par\vspace{5pt}\leftskip=12bp}{\par}
+\newcommand{\role}[4]{\textbf{#1}, #2\par\textbf{\textit{#3}}\hfill\textbf{#4}\par}
+
+\begin{document}
+{\large\bfseries Charles Comiter\par}
+\vspace{10pt}
+\hrule
+\vspace{15pt}
+
+\begin{longtable}{@{}p{\labelcolumn}@{}p{\dimexpr\textwidth-\labelcolumn\relax}@{}}
+\cvrow[15pt]{Last Updated}{Dec 2026}
+
+\cvrow[15pt]{Contact\newline Information}{
+  \textit{Email:} ccomiter@mit.edu\newline
+  \textit{Linkedin:} linkedin.com/in/charles-comiter/\newline
+  \textit{Website:} ccomiter1.github.io
+}
+
+\cvrow[15pt]{Research\newline Interests}{
+  \textbf{Areas:} Machine Learning for Biomedicine, Healthcare, Computational Biology\newline
+  \textbf{Topics:} Multimodal Learning, -omics, Medical Imaging, Future Health Outcomes\newline
+  \textbf{Applications:} Histopathology, Radiology, Clinical Decision Support
+}
+
+\cvrow{Education}{
+  \textbf{Massachusetts Institute of Technology}, Cambridge, Massachusetts, USA
+  \begin{education}
+    Department of Electrical Engineering and Computer Science\par
+    Ph.D., Computer Science, September 2021 -- May 2027\par
+    Received S.M. in Computer Science in May 2024\par
+    Minor in Economics of Healthcare and Biotechnology at MIT Sloan School of Management\par
+    Advisors: Collin M. Stultz and Jian Shu\par
+    Collaborators: Aviv Regev, Charles M. Rudin, Koseki J. Kobayashi-Kirschvink\par
+    \hangindent=10pt Affiliations: Massachusetts General Hospital (MGH), Broad Institute of MIT and Harvard,
+    Human Cell Atlas, MIT Research Laboratory of Electronics (RLE), MIT Computer Science and AI Laboratory (CSAIL)\par
+    \hangindent=10pt Thesis: Redefining the Standard of Care: Artificial Intelligence for Seeing what Clinicians
+    Cannot in Biomedical Images
+  \end{education}
+}
+\cvrow[15pt]{}{
+  \textbf{Yale University}, New Haven, Connecticut, USA
+  \begin{education}
+    B.S., Computer Science, with Distinction, August 2016 -- May 2020\par
+    Significant coursework in Music and Statistics
+  \end{education}
+}
+
+\cvrow{Publications /\newline In Revision}{
+  \textbf{Inference of single cell profiles from histology stains with the Single Cell
+  omics from Histology Analysis Framework (SCHAF)}\par
+  Charles Comiter, Xingjian Chen, Eeshit Dhaval Vaishnav, Koseki J. Kobayashi-Kirschvink,
+  Metamia Ciampricotti, Ke Zhang, Jason Murray, Francesco Monticolo, Jianhuan Qi,
+  Ryota Tanaka, Sonia E. Brodowska, Bo Li, Yiming Yang, Scott J. Rodig, Angeliki Karatza,
+  Alvaro Quintanal Villalonga, Madison Turner, Kathleen L. Pfaff, Judit Jane-Valbuena,
+  Michal Slyper, Julia Waldman, Sebastian Vigneau, Jingyi Wu, Timothy R. Blosser,
+  Asa Segerstolpe, Daniel L. Abravanel, Nikhil Wagle, Shadmehr Demehri, Xiaowei Zhuang,
+  Charles M. Rudin, Johanna Klughammer, Orit Rozenblatt-Rosen, Collin M. Stultz, Jian Shu,
+  Aviv Regev. \textit{In Revision/Submission to Nature}. 2027
+}
+\cvrow{}{
+  \textbf{Prediction of single-cell RNA expression profiles in live cells by Raman microscopy with
+  Raman2RNA}\par
+  Koseki J. Kobayashi-Kirschvink, Charles Comiter, Shreya Gaddam, Taylor Joren,
+  Emanuelle I Grody, Johain R Ounadjela, Ke Zhang, Baoliang Ge, Jeon Woong Kang,
+  Ramnik J Xavier, Peter T.C. So, Tommaso Biancalani, Jian Shu, Aviv Regev.
+  \textit{Nature Biotechnology}. 2024
+}
+\cvrow[15pt]{}{
+  \textbf{Reference-based cell type matching of in situ image-based spatial transcriptomics data on primary
+  visual cortex of mouse brain}\par
+  Yun Zhang, Jeremy A Miller, Jeongbin Park, Boudewijn P Lelieveldt, Brian Long,
+  Tamim Abdelaal, Brian D Aevermann, Tommaso Biancalani, Charles Comiter, Oleh Dzyubachyk,
+  Jeroen Eggermont, Christoffer Mattsson Langseth, Viktor Petukhov, Gabriele Scalia,
+  Eeshit Dhaval Vaishnav, Yilin Zhao, Ed S Lein, Richard H Scheuermann.
+  \textit{Nature Scientific Reports}. 2023
+}
+
+\cvrow{Preprints /\newline In Submission}{
+  \href{https://www.biorxiv.org/content/10.64898/2026.11.17.767412v1}{\textbf{GenVinci reconstructs
+  3D molecular tissue scenes from histology to map senescence across aging and disease}}\par
+  Xingjian Chen, Charles Comiter, Haochun Huang, Yinghan Wu, Ying-Li Su, Judy Zhou,
+  Francesco Monticolo, Max Condouret, Styliani Sapantzi, Jianhuan Qi, Xuemeng Li,
+  Yanwan Cao, Yanran Zhou, Ke Zhang, Ryota Tanaka, Kristina Todorova, Stefano Sol,
+  Justin Ziegler, Denny Sakkas, Christine Lian, Shadmehr Demehri, Anna Mandinova,
+  Wei Min, Jonathan C. Silverstein, Hemali Phatnani, Zhixun Dou, Jeon Woong Kang,
+  Heng Yang, Aviv Regev, Collin M. Stultz, the NIH SenNet Consortium, Peter T. C. So,
+  Jian Shu. \textit{In Submission to Cell}. 2026
+}
+\cvrow[15pt]{}{
+  \textbf{SpaceTx: a roadmap for benchmarking spatial transcriptomics exploration of the brain}\par
+  Brian Long, Jeremy Miller, The SpaceTx Consortium (including Charles Comiter).
+  \textit{arXiv}. 2023
+}
+
+\cvrow{Professional\newline Experience}{
+  \role{Broad Institute of MIT and Harvard}{Cambridge, Massachusetts, USA}
+       {Research Intern, Regev Lab}{June 2020 -- September 2021}
+  Development of deep learning models for modality transfer and domain integration in biological
+  imaging and single-cell omics. Collaborations include the Human Tumor Atlas Pilot Project,
+  Human Cell Atlas, and Memorial Sloan Kettering Cancer Center.
+}
+\cvrow{}{
+  \role{Facebook}{New York, New York, USA}
+       {Software Engineer}{September 2020 -- September 2021}
+  Member of the Responsible Artificial Intelligence / Fairness in AI team. Wrote statistical and
+  infrastructure software to evaluate the fairness of Facebook's AI systems.
+}
+\cvrow{}{
+  \role{Facebook}{New York, New York, USA}
+       {Software Engineer Intern}{August -- November 2019}
+  ML Infrastructure for Messenger team. Designed and implemented a domain-specific language and
+  companion compiler for AI feature engineering. Received highest possible performance review.
+}
+\cvrow{}{
+  \role{Dropbox}{San Francisco, California, USA}
+       {Software Engineer Intern}{May -- August 2019}
+  Filesystem Infrastructure team. Engineered cache implementations for file access/permissions
+  metadata for major latency improvements.
+}
+\cvrow[15pt]{}{
+  \role{Accenture}{Chicago, Illinois, USA}
+       {Technology Analyst Intern}{June -- August 2018}
+  Fullstack development and rapid prototyping of web applications for clients.
+}
+
+\cvrow[15pt]{Patents}{
+  \textbf{Live-cell label-free prediction of single-cell omics profiles by microscopy.}
+  U.S. Patent Application US20240371184A1; International Publication WO2023091970A1
+  (PCT/US2022/079989). Charles Comiter, Koseki J. Kobayashi-Kirschvink, Tommaso Biancalani,
+  Peter T.C. So, Jian Shu, Aviv Regev. Filed November 16, 2022. Published May 25, 2023 (WO);
+  November 21, 2024 (US)
+}
+
+\cvrow[15pt]{Honors and\newline Awards}{
+  Siebel Scholar Fellowship, November 2023\newline
+  EECS Departmental Fellowship, September 2021
+}
+
+\cvrow[15pt]{Invited Talks}{
+  Inference of Single Cell Profiles from Histology Stains with SCHAF,
+  University of Hong Kong Blood Engineering Lab, April 2023\par\vspace{11pt}
+  Inference of Single Cell Profiles from Histology Stains with SCHAF,
+  La Jolla Institute for Immunology, April 2023\par\vspace{11pt}
+  Inference of Single Cell Profiles from Histology Stains with SCHAF,
+  Models, Inference, and Algorithms, Broad Institute of MIT and Harvard, March 2023\par\vspace{11pt}
+  Inference of Single Cell Profiles from Histology Stains with SCHAF,
+  Klarman Cell Observatory Scientific Advisory Board, Broad Institute of MIT and Harvard, June 2021
+}
+
+\cvrow[15pt]{Poster\newline Presentations}{
+  Xingjian Chen, Charles Comiter, Collin M. Stultz, Jian Shu.
+  Generation of cellular images from single-cell gene expression with GenVinci,
+  MIT-MGB AI Cures Conference, Cambridge, MA, April 2024\par\vspace{11pt}
+  Charles Comiter, Koseki J. Kobayashi-Kirschvink, Aviv Regev, Jian Shu.
+  ImageOmicsNet: Linking Images and Genomics with Machine Learning,
+  MIT-MGB AI Cures Conference, Cambridge, MA, April 2023
+}
+
+\cvrow[5pt]{Teaching}{
+  Graduate Teaching Assistant: Computational Tools for MD/PhD Students, MIT, January 2026
+}
+\cvrow[5pt]{}{
+  Graduate Teaching Assistant: AI and Decision Making in Medicine: From Disease to Therapy, MIT, Fall 2025
+}
+\cvrow[5pt]{}{
+  Graduate Teaching Assistant: Computational Tools for MD/PhD Students, MIT, January 2025
+}
+\cvrow[5pt]{}{
+  Graduate Teaching Assistant: Quantitative Methods for Natural Language Processing, MIT, Fall 2022
+}
+\cvrow[5pt]{}{
+  Undergraduate Learning Assistant: Introductions to Systems Programming and Computer Organization,
+  Yale, Spring 2020
+}
+\cvrow[5pt]{}{
+  Undergraduate Learning Assistant: Mathematical Tools for Computer Science, Yale, Fall 2018
+}
+\cvrow[15pt]{}{
+  Mentorship: Mentoring Undergraduate and Early Graduate Students in the Stultz and Shu Laboratories at MIT
+}
+
+\cvrow[15pt]{Service}{
+  Reviewer: \textit{Nature Genetics}, 2025\newline
+  Reviewer: \textit{Nature Biotechnology}, 2024\newline
+  Reviewer: \textit{Nature Methods}, 2023 - 2024
+}
+
+\cvrow[8pt]{Skills and\newline Miscellany}{
+  Technical: Python, PyTorch, NumPy, Scanpy, Pandas, C, GoLang, Bash, LaTeX, Codex
+}
+\cvrow[8pt]{}{
+  \hangindent=15pt Other: Spanish (Working Proficiency), Yiddish (Extremely Elementary),
+  Classical Percussion (Specialty in Four Mallet Marimba, First Prize in the 2014 Great Plains
+  International Marimba and 2015 New World Symphony Side by Side Masterclass Competitions,
+  Percussionist in Yale Symphony Orchestra and adjacent ensembles)
+}
+\cvrow[0pt]{}{
+  \hangindent=15pt Miscellany: Creator of \textit{Yale Memes for Special Snowflake Teens} (Featured on NPR),
+  National Merit Scholarship Semi-Finalist (2016), Dreyfoos Arts High School Salutatorian
+}
+\end{longtable}
+\end{document}
